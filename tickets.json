@@ -1,0 +1,44 @@
+[
+  {
+    "id": "T-881",
+    "summary": "Customer requested to speak with a human agent.",
+    "priority": "normal",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-882",
+    "summary": "Customer has complaints and is requesting to speak with a manager.",
+    "priority": "high",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-883",
+    "summary": "Customer reports a lost card and is inquiring about replacement time and a tracking request related to fraud.",
+    "priority": "high",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-884",
+    "summary": "Customer reports money debited for a transfer that failed and requests support",
+    "priority": "high",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-885",
+    "summary": "Refund for transaction TXN2088 has not been received after 6 days.",
+    "priority": "high",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-886",
+    "summary": "Customer wants to file a complaint about the service received.",
+    "priority": "high",
+    "customer": "CUST-48213"
+  },
+  {
+    "id": "T-887",
+    "summary": "Customer wants to talk to a human agent",
+    "priority": "normal",
+    "customer": "CUST-48213"
+  }
+]

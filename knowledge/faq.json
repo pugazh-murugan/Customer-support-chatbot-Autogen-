@@ -1,0 +1,22 @@
+[
+  {"q": "How do I block my debit or credit card?", "tags": ["card", "block", "lost", "stolen", "fraud"],
+   "a": "Open the mobile app > Cards > select your card > Block card. You can also call the 24x7 number printed on the back of your card. A blocked card cannot be used for any transaction, and you can request a replacement right after."},
+  {"q": "How long does a replacement debit card take?", "tags": ["card", "replacement", "delivery", "dispatch"],
+   "a": "Replacement cards are usually delivered within 5-7 working days after the request is approved. You can track the request with its reference ID (for example REQ1042)."},
+  {"q": "My money was debited but the transfer failed. What now?", "tags": ["transfer", "failed", "imps", "neft", "upi", "refund", "reversal", "debited"],
+   "a": "Failed transfers are normally reversed automatically to your account within 3-5 working days. If the amount has not come back after 5 working days, share the transaction reference and we will raise a priority ticket."},
+  {"q": "What are the UPI and IMPS transfer limits?", "tags": ["upi", "imps", "limit", "transfer", "daily"],
+   "a": "Limits depend on your account type and are shown in the app under Settings > Transaction limits. You can change them there at any time, and a higher limit may need extra verification."},
+  {"q": "I forgot my net banking password.", "tags": ["password", "netbanking", "login", "reset", "forgot"],
+   "a": "On the login page choose 'Forgot password' and verify yourself in the app. Never share your password, PIN or OTP with anyone, including bank staff."},
+  {"q": "How do I update my mobile number or address?", "tags": ["mobile", "address", "update", "kyc", "contact"],
+   "a": "Open the app > Profile > Personal details > Update. Changes may need a short verification and take up to 2 working days to reflect."},
+  {"q": "How can I get my account statement?", "tags": ["statement", "account", "download", "passbook"],
+   "a": "Go to the app > Accounts > Statements, pick the period and download the PDF. Statements for the last 12 months are available instantly."},
+  {"q": "How do I check the status of my loan application?", "tags": ["loan", "application", "status", "personal", "home"],
+   "a": "Use your loan reference ID (for example LN3310) to check the status. Most applications are reviewed within 2-3 working days once all documents are verified."},
+  {"q": "What are the charges for a cheque book or a duplicate statement?", "tags": ["charges", "fees", "cheque", "duplicate"],
+   "a": "Charges vary by account type. The current fee schedule is available in the app under Help > Fees and charges."},
+  {"q": "How do I talk to a human agent?", "tags": ["human", "agent", "call", "specialist", "complaint"],
+   "a": "Tell me you want a human specialist and I will create a ticket for you. Priority cases are called back within 1 hour."}
+]
